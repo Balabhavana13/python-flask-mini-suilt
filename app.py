@@ -7,5 +7,9 @@ app = Flask(__name__)
 def welcome():
     return "Welcome to Flask Application!"
 
+@app.route('/bcode')
+def bcode():
+    return redirect(ur_for('/Surl.py')
+
 if __name__ == '__main__':
     app.run(debug=True)
